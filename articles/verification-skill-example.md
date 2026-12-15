@@ -2,11 +2,18 @@
 title: 【解説】AIエージェントにUIを「検証」させるスキル設計 ― poteto/verification-skill-example を読む
 tags:
   - AIエージェント
-  - Cursor
-  - E2E
+  - cursor
+  - e2e
   - テスト
   - ClaudeCode
-private: true
+private: false
+updated_at: '2026-12-15T11:34:38+09:00'
+id: a22a5a6df483eb972a31
+organization_url_name: null
+slide: false
+ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 # はじめに
