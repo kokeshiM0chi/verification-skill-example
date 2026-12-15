@@ -11,7 +11,7 @@ private: true
 
 # はじめに
 
-この記事は、[poteto さんの verification-skill-example](https://github.com/poteto/verification-skill-example) を読み解く解説シリーズの第1回です。
+この記事は、[poteto さんの verification-skill-example](https://github.com/poteto/verification-skill-example) を読み解く解説記事です。
 
 このリポジトリは、大規模なデスクトップアプリを題材に、**AIエージェントに UI の動作確認をさせるための「プロジェクト専用スキル」と「機能マップ」** の作り方を示したサンプルです。
 
@@ -157,6 +157,6 @@ test -f .git && echo checkout
 
 # おわりに
 
-verification-skill-example は、「エージェントに確認させる」ことを**証拠の基準**と**読む範囲の設計**で仕組みにしたサンプルです。次回以降は、SKILL.md の書き方と、機能ファイルの書き方を、それぞれ詳しく見ていく予定です。
+verification-skill-example は、「エージェントに確認させる」ことを**証拠の基準**と**読む範囲の設計**で仕組みにしたサンプルです。コードは含まれていませんが、そのぶん構成と書き方の型がはっきり見えます。エージェントに E2E 確認を任せたいプロジェクトなら、まず `SKILL.md` 1枚と、よく触る機能のファイル数枚から始めてみてください。
 
 - 元リポジトリ：https://github.com/poteto/verification-skill-example
